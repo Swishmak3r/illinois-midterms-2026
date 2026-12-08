@@ -1,6 +1,6 @@
 // Bundled OpenFEC snapshot; updated only after a complete successful fetch.
 window.IL_LIVE_SYNC_META = {
-  "lastAutomatedSync": "2026-12-08 00:25 UTC",
+  "lastAutomatedSync": "2026-12-08 22:17 UTC",
   "source": "Federal Election Commission - reported candidate totals",
   "sourceUrl": "https://www.fec.gov/data/candidates/?cycle=2026&election_full=false&state=IL",
   "cycle": 2026,
@@ -245,10 +245,10 @@ window.IL_LIVE_SYNC_META = {
       "cycle": 2026,
       "two_year_period": 2026,
       "receipts": 2785400.12,
-      "disbursements": 2783700.1,
-      "cash_on_hand_end_period": "1700.02",
+      "disbursements": 2785400.12,
+      "cash_on_hand_end_period": "0.00",
       "coverage_start_date": "2025-04-01",
-      "coverage_end_date": "2026-09-30"
+      "coverage_end_date": "2026-12-04"
     },
     {
       "candidate_id": "H2IL17147",
@@ -3098,7 +3098,7 @@ window.IL_LIVE_SYNC_META = {
       "disbursements": 0.0,
       "cash_on_hand_end_period": "1415.04",
       "coverage_start_date": "2025-01-01",
-      "coverage_end_date": "2026-09-30"
+      "coverage_end_date": "2026-11-23"
     },
     {
       "candidate_id": "H8IL13192",
