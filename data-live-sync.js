@@ -1,6 +1,6 @@
 // Bundled OpenFEC snapshot; updated only after a complete successful fetch.
 window.IL_LIVE_SYNC_META = {
-  "lastAutomatedSync": "2026-12-11 04:17 UTC",
+  "lastAutomatedSync": "2026-12-12 04:02 UTC",
   "source": "Federal Election Commission - reported candidate totals",
   "sourceUrl": "https://www.fec.gov/data/candidates/?cycle=2026&election_full=false&state=IL",
   "cycle": 2026,
@@ -971,21 +971,6 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-06-30"
     },
     {
-      "candidate_id": "S6IL00466",
-      "name": "CHLEBEK, CASIMER MR.",
-      "office": "S",
-      "district": "00",
-      "party": "REP",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 202000.0,
-      "disbursements": 201972.54,
-      "cash_on_hand_end_period": "27.46",
-      "coverage_start_date": "2025-04-01",
-      "coverage_end_date": "2026-07-27"
-    },
-    {
       "candidate_id": "S2IL00200",
       "name": "CHLEBEK, CASEY",
       "office": "S",
@@ -1003,6 +988,21 @@ window.IL_LIVE_SYNC_META = {
     {
       "candidate_id": "S0IL00550",
       "name": "CHLEBEK, CASEY",
+      "office": "S",
+      "district": "00",
+      "party": "REP",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 202000.0,
+      "disbursements": 201972.54,
+      "cash_on_hand_end_period": "27.46",
+      "coverage_start_date": "2025-04-01",
+      "coverage_end_date": "2026-07-27"
+    },
+    {
+      "candidate_id": "S6IL00466",
+      "name": "CHLEBEK, CASIMER MR.",
       "office": "S",
       "district": "00",
       "party": "REP",
@@ -2171,21 +2171,6 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-09-30"
     },
     {
-      "candidate_id": "H0IL10302",
-      "name": "DOLD, ROBERT JAMES JR",
-      "office": "H",
-      "district": "10",
-      "party": "REP",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "-16951.61",
-      "coverage_start_date": "2025-01-01",
-      "coverage_end_date": "2026-09-30"
-    },
-    {
       "candidate_id": "H0IL01210",
       "name": "MATTHEWS, AMEENA",
       "office": "H",
@@ -2199,6 +2184,36 @@ window.IL_LIVE_SYNC_META = {
       "cash_on_hand_end_period": "0.00",
       "coverage_start_date": null,
       "coverage_end_date": null
+    },
+    {
+      "candidate_id": "H6IL09186",
+      "name": "ABREVAYA, DAVID",
+      "office": "H",
+      "district": "09",
+      "party": "DEM",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "0.00",
+      "coverage_start_date": "2025-04-13",
+      "coverage_end_date": "2025-04-16"
+    },
+    {
+      "candidate_id": "H0IL10302",
+      "name": "DOLD, ROBERT JAMES JR",
+      "office": "H",
+      "district": "10",
+      "party": "REP",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "-16951.61",
+      "coverage_start_date": "2025-01-01",
+      "coverage_end_date": "2026-09-30"
     },
     {
       "candidate_id": "H0IL14080",
@@ -2236,6 +2251,21 @@ window.IL_LIVE_SYNC_META = {
       "office": "H",
       "district": "06",
       "party": "DEM",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "0.00",
+      "coverage_start_date": null,
+      "coverage_end_date": null
+    },
+    {
+      "candidate_id": "H8IL13234",
+      "name": "KOPROWSKI, EUGENE J PHD",
+      "office": "H",
+      "district": "13",
+      "party": "REP",
       "state": "IL",
       "cycle": 2026,
       "two_year_period": 2026,
@@ -2296,21 +2326,6 @@ window.IL_LIVE_SYNC_META = {
       "office": "H",
       "district": "01",
       "party": "DEM",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "0.00",
-      "coverage_start_date": null,
-      "coverage_end_date": null
-    },
-    {
-      "candidate_id": "H8IL13234",
-      "name": "KOPROWSKI, EUGENE J PHD",
-      "office": "H",
-      "district": "13",
-      "party": "REP",
       "state": "IL",
       "cycle": 2026,
       "two_year_period": 2026,
@@ -2921,21 +2936,6 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-09-30"
     },
     {
-      "candidate_id": "H4IL03077",
-      "name": "LIPINSKI, DANIEL WILLIAM WILLIAM",
-      "office": "H",
-      "district": "03",
-      "party": "DEM",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "0.00",
-      "coverage_start_date": null,
-      "coverage_end_date": null
-    },
-    {
       "candidate_id": "H6IL10135",
       "name": "RODKIN ROTERING, NANCY",
       "office": "H",
@@ -2949,6 +2949,21 @@ window.IL_LIVE_SYNC_META = {
       "cash_on_hand_end_period": "1024.77",
       "coverage_start_date": "2025-01-01",
       "coverage_end_date": "2026-09-30"
+    },
+    {
+      "candidate_id": "H4IL03077",
+      "name": "LIPINSKI, DANIEL WILLIAM WILLIAM",
+      "office": "H",
+      "district": "03",
+      "party": "DEM",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "0.00",
+      "coverage_start_date": null,
+      "coverage_end_date": null
     },
     {
       "candidate_id": "H0IL03109",
@@ -3146,6 +3161,21 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": null
     },
     {
+      "candidate_id": "H2IL06058",
+      "name": "COOLIDGE, LESLIE ANNE",
+      "office": "H",
+      "district": "06",
+      "party": "DEM",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "0.00",
+      "coverage_start_date": "2025-01-01",
+      "coverage_end_date": "2026-09-30"
+    },
+    {
       "candidate_id": "H4IL14140",
       "name": "LEIV, MATTHEW",
       "office": "H",
@@ -3191,17 +3221,17 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": null
     },
     {
-      "candidate_id": "H2IL06058",
-      "name": "COOLIDGE, LESLIE ANNE",
+      "candidate_id": "H0IL15194",
+      "name": "WEAVER, ERIKA C",
       "office": "H",
-      "district": "06",
+      "district": "15",
       "party": "DEM",
       "state": "IL",
       "cycle": 2026,
       "two_year_period": 2026,
       "receipts": 0.0,
       "disbursements": 0.0,
-      "cash_on_hand_end_period": "0.00",
+      "cash_on_hand_end_period": "1101.30",
       "coverage_start_date": "2025-01-01",
       "coverage_end_date": "2026-09-30"
     },
@@ -3236,21 +3266,6 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-09-30"
     },
     {
-      "candidate_id": "H0IL15194",
-      "name": "WEAVER, ERIKA C",
-      "office": "H",
-      "district": "15",
-      "party": "DEM",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "1101.30",
-      "coverage_start_date": "2025-01-01",
-      "coverage_end_date": "2026-09-30"
-    },
-    {
       "candidate_id": "H0IL01186",
       "name": "GAD, SARAH",
       "office": "H",
@@ -3266,7 +3281,7 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": null
     },
     {
-      "candidate_id": "H8IL09240",
+      "candidate_id": "H8IL09232",
       "name": "HILL, TAMIKA LA'SHON MRS.",
       "office": "H",
       "district": "09",
@@ -3281,7 +3296,7 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": null
     },
     {
-      "candidate_id": "H8IL09232",
+      "candidate_id": "H8IL09240",
       "name": "HILL, TAMIKA LA'SHON MRS.",
       "office": "H",
       "district": "09",
@@ -3354,21 +3369,6 @@ window.IL_LIVE_SYNC_META = {
       "cash_on_hand_end_period": "0.00",
       "coverage_start_date": "2025-01-01",
       "coverage_end_date": "2026-06-30"
-    },
-    {
-      "candidate_id": "H6IL09186",
-      "name": "ABREVAYA, DAVID",
-      "office": "H",
-      "district": "09",
-      "party": "DEM",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "0.00",
-      "coverage_start_date": "2025-04-13",
-      "coverage_end_date": "2025-04-16"
     }
   ]
 };
