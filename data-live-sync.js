@@ -1,6 +1,6 @@
 // Bundled OpenFEC snapshot; updated only after a complete successful fetch.
 window.IL_LIVE_SYNC_META = {
-  "lastAutomatedSync": "2026-12-17 17:09 UTC",
+  "lastAutomatedSync": "2026-12-18 16:40 UTC",
   "source": "Federal Election Commission - reported candidate totals",
   "sourceUrl": "https://www.fec.gov/data/candidates/?cycle=2026&election_full=false&state=IL",
   "cycle": 2026,
@@ -2201,21 +2201,6 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": null
     },
     {
-      "candidate_id": "H8IL13234",
-      "name": "KOPROWSKI, EUGENE J PHD",
-      "office": "H",
-      "district": "13",
-      "party": "REP",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "0.00",
-      "coverage_start_date": null,
-      "coverage_end_date": null
-    },
-    {
       "candidate_id": "S0IL00667",
       "name": "SOLOMON, GAVIN",
       "office": "S",
@@ -2385,6 +2370,21 @@ window.IL_LIVE_SYNC_META = {
       "name": "SOLOMON, GAVIN",
       "office": "S",
       "district": "00",
+      "party": "REP",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "0.00",
+      "coverage_start_date": null,
+      "coverage_end_date": null
+    },
+    {
+      "candidate_id": "H8IL13234",
+      "name": "KOPROWSKI, EUGENE J PHD",
+      "office": "H",
+      "district": "13",
       "party": "REP",
       "state": "IL",
       "cycle": 2026,
