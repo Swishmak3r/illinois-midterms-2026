@@ -1,6 +1,6 @@
 // Bundled OpenFEC snapshot; updated only after a complete successful fetch.
 window.IL_LIVE_SYNC_META = {
-  "lastAutomatedSync": "2026-12-19 15:45 UTC",
+  "lastAutomatedSync": "2026-12-20 16:01 UTC",
   "source": "Federal Election Commission - reported candidate totals",
   "sourceUrl": "https://www.fec.gov/data/candidates/?cycle=2026&election_full=false&state=IL",
   "cycle": 2026,
@@ -971,8 +971,8 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-06-30"
     },
     {
-      "candidate_id": "S0IL00550",
-      "name": "CHLEBEK, CASEY",
+      "candidate_id": "S6IL00466",
+      "name": "CHLEBEK, CASIMER MR.",
       "office": "S",
       "district": "00",
       "party": "REP",
@@ -1001,8 +1001,8 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-07-27"
     },
     {
-      "candidate_id": "S6IL00466",
-      "name": "CHLEBEK, CASIMER MR.",
+      "candidate_id": "S0IL00550",
+      "name": "CHLEBEK, CASEY",
       "office": "S",
       "district": "00",
       "party": "REP",
@@ -2186,6 +2186,21 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-09-30"
     },
     {
+      "candidate_id": "H6IL09186",
+      "name": "ABREVAYA, DAVID",
+      "office": "H",
+      "district": "09",
+      "party": "DEM",
+      "state": "IL",
+      "cycle": 2026,
+      "two_year_period": 2026,
+      "receipts": 0.0,
+      "disbursements": 0.0,
+      "cash_on_hand_end_period": "0.00",
+      "coverage_start_date": "2025-04-13",
+      "coverage_end_date": "2025-04-16"
+    },
+    {
       "candidate_id": "H8IL13218",
       "name": "HORGES, BRADLEY MR.",
       "office": "H",
@@ -2326,21 +2341,6 @@ window.IL_LIVE_SYNC_META = {
       "office": "S",
       "district": "00",
       "party": "W",
-      "state": "IL",
-      "cycle": 2026,
-      "two_year_period": 2026,
-      "receipts": 0.0,
-      "disbursements": 0.0,
-      "cash_on_hand_end_period": "0.00",
-      "coverage_start_date": null,
-      "coverage_end_date": null
-    },
-    {
-      "candidate_id": "H8IL13234",
-      "name": "KOPROWSKI, EUGENE J PHD",
-      "office": "H",
-      "district": "13",
-      "party": "REP",
       "state": "IL",
       "cycle": 2026,
       "two_year_period": 2026,
@@ -3356,19 +3356,19 @@ window.IL_LIVE_SYNC_META = {
       "coverage_end_date": "2026-09-30"
     },
     {
-      "candidate_id": "H6IL09186",
-      "name": "ABREVAYA, DAVID",
+      "candidate_id": "H8IL13234",
+      "name": "KOPROWSKI, EUGENE J PHD",
       "office": "H",
-      "district": "09",
-      "party": "DEM",
+      "district": "13",
+      "party": "REP",
       "state": "IL",
       "cycle": 2026,
       "two_year_period": 2026,
       "receipts": 0.0,
       "disbursements": 0.0,
       "cash_on_hand_end_period": "0.00",
-      "coverage_start_date": "2025-04-13",
-      "coverage_end_date": "2025-04-16"
+      "coverage_start_date": null,
+      "coverage_end_date": null
     }
   ]
 };
